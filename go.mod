@@ -1,6 +1,6 @@
 module github.com/kubewarden/k8s-objects-generator
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/blang/semver/v4 v4.0.0
